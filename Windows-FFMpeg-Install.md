@@ -9,7 +9,7 @@ This means MovieBarCode can't find FFmpeg, and that's how it chops up the video 
 
 Create a new folder called ffmpeg in the C:\ directory. And from the unzipped folder from your download, there will be a directory inside called bin. Copy the bin directory into your newly created C:\ffmpeg directory.
 
-Lastly, we need to add ffmpeg to you PATH variable so Windows knows where to find it. Open up the start menu, and right click on Computer and select Properties. From there on the left side of the Window there will be an option for "Advanced system settings" and select that.
+Lastly, we need to add ffmpeg to your PATH variable so Windows knows where to find it. Open up the start menu, and right click on Computer and select Properties. From there on the left side of the Window there will be an option for "Advanced system settings" and select that.
 
 From the advanced tab of the system settings window click the "Environment Variables" button. That window should look something like this:
 
